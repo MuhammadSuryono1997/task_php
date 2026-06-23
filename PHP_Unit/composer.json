@@ -2,7 +2,7 @@
     "name": "yono/php_unit",
     "require": {},
     "require-dev": {
-        "phpunit/phpunit": "^8.5"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload": {
         "psr-4": {
